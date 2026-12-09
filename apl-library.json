@@ -1,20 +1,20 @@
 {
-  "name": "peakrdl_cli",
-  "package": "peakrdl-cli",
-  "version": "1.0.0",
-  "title": "مكتبة peakrdl_cli — مكتبة peakrdl للغة APL للغة APL",
-  "description": "مكتبة peakrdl للغة APL. كلمات عربية للغة APL تلف حزمة peakrdl.",
-  "entry": "peakrdl_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "peakrdl-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "peakrdl_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-peakrdl_cli"
+ "name": "peakrdl_cli",
+ "package": "peakrdl-cli",
+ "version": "1.0.0",
+ "title": "مكتبة peakrdl_cli للغة APL",
+ "description": "مكتبة peakrdl للغة APL. كلمات عربية للغة APL تلف حزمة peakrdl.",
+ "entry": "peakrdl_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "peakrdl-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "peakrdl_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-peakrdl_cli"
 }
